@@ -1,8 +1,50 @@
 {
- "date": "Wednesday, December 9",
- "pick": "mxh0xqan",
+ "date": "Thursday, December 10",
+ "pick": "mxh3r816",
  "warn": "Gemini gemini-flash-lite-latest HTTP 402: {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https:",
  "items": [
+  {
+   "kind": "news",
+   "label": "News",
+   "title": "Office of Communications - Miami-Dade County Public Schools",
+   "source": "Miami-Dade County Public Schools",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVU2g2WUFycVd2ZXlMZmU3UDM3QzViWVBfOTUtSjRQWVp1dVQ0YkY2MFRpLV90enpNVnJQNzJiQ2R5VGpKcFMyNEU3azN3WjRhZGdXdGxpMFQ0eHNZUmdBOHJhMkI5dmhwU3YtX3lta3BZOVZGX1dVSg?oc=5",
+   "t": 1796876172000,
+   "n": 1,
+   "id": 1,
+   "link": "https://news.dadeschools.net/cmnc/new/37907?csrt=14183438630925294992",
+   "text": "In preparation for the 2026 G20 Leaders' Summit in Doral on Dec. 14-15, Miami-Dade County Public Schools (M-DCPS) has developed operational plans to ensure continuity of instruction and minimize disruptions resulting from anticipated traffic, transportation, and security impacts associated with the international event. Security measures related to the summit are expected to result in road closures and increased traffic in portions of Doral and surrounding areas.\nUnder the District's state-approved Instructional Continuity Plan, seven Doral-area schools will transition to virtual instruction on Dec. 14 and 15 due to expected road closures, security perimeters, and transportation disruptions in the immediate vicinity of the summit venue. The affected schools are Andrea Castillo Preparatory Academy, Eugenia B. Thomas K-8 Center, J.C. Bermudez Doral Senior High School, John I. Smith K-8 Center, Dr. Rolando Espinosa K-8 Center, Ronald W. Reagan/Doral Senior High School, Dr. Toni Bilbao Preparatory Academy, and SAS Doral Campus.\nIn-person instruction at affected schools is scheduled to resume Wednesday, Dec. 16, 2026.\nAll other M-DCPS schools, Region offices, and District administrative offices will continue operating on their regular schedules. Families and employees are encouraged to plan ahead, allow additional travel time, and monitor official District communications for updates related to traffic conditions and school operations.\nMiami-Dade County Public Schools (M-DCPS) is reimagining its prekindergarten magnet offerings with the launch of new voluntary prekindergarten (VPK) magnet programs\nWe began this new school year proudly marking the 140th anniversary of the founding of Miami-Dade County Public Schools. But history is more than a collection of years — it is a living thread that connects who we were, who we are, and who we dare to become.\nGeorge T. Baker Aviation Tech College Prepares Student for High Paying Aviation Careers\nMiami-Dade County Public Schools is Ready to Bring Excellence, Choice, Innovation, and Safety this New School Year\nStudents Represent Florida in National We the People Competition\nM-DCPS has partnered with several organizations to launch the Zero Drownings Miami-Dade which provides swimming instruction to preschool and kindergarten students at local county pools.\nSince 1985, M-DCPS has allowed genuine student input on District policies by the establishing and upholding of the role of the Student Advisor to the School Board. Maurits Acosta was the 40th School Board student advisor.\nExceptional Student Education at M-DCPS helps students thrive",
+   "thin": false,
+   "desc": ""
+  },
+  {
+   "kind": "news",
+   "label": "News",
+   "title": "G20 traffic plans shift as new road closures announced across Miami-Dade",
+   "source": "NBC 6 South Florida",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZVUxcXlRV195MFlqS1RhR3l0dnhlUV9LT0JTOEdfSjFpeElDMGxIbTE5cklDSWloRjU2eUxPWWNxMWlweURDY0NZTDAydS1PeWVISS01VlpZRWN0bHdINVBTUzFWWDhkQ1lYWU4tNl9BNmpTanNGREc3MUlnRGhqM0N3aHQ3Mjd6YWF1eG14aFBFaE9oaldZSFBsRU0tVjV1Y0VrZTNPUnM3djRFM0xONmRYYVo0RENBMTJtcjRGTGXSAcgBQVVfeXFMTWtFNnNnUXNlTVhSdWF3TVltcENsSVNzbzRYUVpuTEZnbVFRN1Bha3RVWG01blVqaDRxWFNJblZwZmlMQ3dNcWI1bGpCVFg5MXI3TDNOVnVQM1NQcXVfa0NQdTNGdzNwM0xIcFZ0RlIwOFRyX1VYSkI4dGJzX2ZZaWpGSEFqaUtSV2pjby1RTlNLSGVVTy1WeTR5dEVYWVNCU1F4aUxMdkpFRUJ2RDJCQW9NNWx0bDViXzl6VFQzbFdyTmJBUHZlcHo?oc=5",
+   "t": 1796875468000,
+   "n": 1,
+   "id": 2,
+   "link": "https://www.nbcmiami.com/video/nbc-6-news/g20-traffic-plans-shift-as-new-road-closures-announced-across-miami-dade/3898871/",
+   "text": "The G20 traffic plan keeps changing, with new road closures and eased restrictions across Miami-Dade",
+   "thin": true,
+   "desc": ""
+  },
+  {
+   "kind": "news",
+   "label": "News",
+   "title": "Miami Beach Police officer relieved of duty in connection to 2014 incident amid ongoing investigation into explicit texts",
+   "source": "WSVN",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5xanFTamhRcWtuLVhKNk5BSUp6bEdxaEJnX3Brd3l6R0wzOEFzSUZ2T3JYOXFKcHVSNGhNQ0Jpckp6cTJRM2N5bmREOXM2VVZoazVOZWRiQllXUV9kcWdCaVlxZTFwM1RibnNhMHpjNFBfelZrYndyUw?oc=5",
+   "t": 1796874936000,
+   "n": 1,
+   "id": 3,
+   "link": "https://wsvn.com/news/local/miami-dade/miami-beach-cop-relieved-duty/",
+   "text": "MIAMI BEACH, FLA. (WSVN) - A Miami Beach Police officer has been relieved of duty in connection with a 2014 incident, while a separate controversy over the officer’s years-old text messages sparked heated exchanges at City Hall on Wednesday.\nThe move follows a contentious day at Miami Beach City Hall, where commissioners revisited a years-old text message scandal involving the officer and other department members.\nAt Wednesday night’s meeting, Miami Beach Chief of Police Wayne Jones confirmed that Officer Eric Schultz was relieved of duty with pay.\nSchultz’s and other officers’ text messages were the focus of the meeting after commissioners discussed recently obtained documents related to them.\nIn 2024, the department disciplined the four Miami Beach police officers over the messages. At least one message was reported to contain child sexual abuse material.\nSince the messages were revealed, Commissioner David Suarez has been raising concerns about Schultz and his colleagues. He believes the reprimands the officers involved faced weren’t enough.\n“You are under no obligation to defend an officer who’s sending child sex abuse material to other officers,” Suarez said during the meeting.\nCommissioners told 7News that recently obtained documents revealed Schultz was the officer who sent a message containing child sexual abuse material.\nThe meeting sparked tense exchanges as residents and commissioners weighed in on how the police department handled the text message scandal.\n“And then what you do is you call him and say, ‘You know, internal affairs is investigating four cops.’ You get your headline, you get your clickbait,” said a resident on the microphone at the commission meeting.\nFollowing the meeting, Suarez said he knew he was right about Schultz and the other officers.\n“A couple of beautiful words in the dictionary and it’s, ‘I told you so,'” said Suarez.\nCommissioner Joe Magazine said confirming the material’s contents was a turning point for him.\n“It was uncertain if it was ever confirmed previously if these images contain anything involving a minor, and once that was confirmed to me, there was a line in the sand that I would never look past,” Magazine said.\nDespite the ongoing investigation and the commissioners’ opinions, Schultz’s removal from duty Wednesday night was tied to a separate matter. City officials said it related to an incident involving the handling of a special victim in 2014.\nIn a statement to 7News, Miami Beach spokesperson Christopher Bess said:\n“Mr. Eric Shultz has been relieved of duty pending the outcome of an internal affairs investigation. The Miami Beach Police Department remains committed to accountability and upholding the highest standards of professional conduct.",
+   "thin": false,
+   "desc": "MIAMI BEACH, FLA. (WSVN) - A Miami Beach Police officer has been relieved of duty in connection with a 2014 incident, while a separate controversy Read More"
+  },
   {
    "kind": "sports",
    "label": "Sports",
@@ -11,7 +53,7 @@
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPT1M5a1F0aVNGWm41Zm1FNzhtc2p1NWlUdFJMTm1IdUNtbmhTbEVXcUpzOHR0d0FSR251RVR0V1AzT2JscVAtTGM3WVZvRXFGWENnX3F5Q2RYSEZMUEMyMmdUMjd6RnozMk44dEV0eWxyM2ljb2pZdm1DRndhaEFQZ0U3NFg5ek1pekR4eXRVejdvSXFFUXZpSFkwaXhrVjBoT0F2OUhKeDJaVFdhVkQ5OU5SblRvRnJhWENEVHlQMm1NZWk0WU5v?oc=5",
    "t": 1796874263000,
    "n": 1,
-   "id": 1,
+   "id": 4,
    "link": "https://sportsbook.fanduel.com/soccer/esoccer-h2h-gg-league-2x4mins/whitecaps-fc-(unleashed)-v-inter-miami-cf-(emperor)-36417899",
    "text": "",
    "thin": true,
@@ -24,8 +66,8 @@
    "source": "Bleacher Report",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVDllWk45T1R0TmMtRS1weVN5NXZjSFctT3F2VWM2bVRsQmZHMHREYTJKaHd5OGxTODc3eGlTQVRudkdLXzdPVVJKeFB2TWlpM21Bdi1DMXdsMVJVU1VBYWkzeXIzTGZHbGhZSEdIQjY2dEEtZjB1TTVxMlk2UkNiSDd0a3BCQlZ0NWc?oc=5",
    "t": 1796871649000,
-   "n": 1,
-   "id": 2,
+   "n": 2,
+   "id": 5,
    "link": "https://bleacherreport.com/game/cleveland-cavaliers-vs-miami-heat-2026-12-10-19-30",
    "text": "Cavaliers vs. Heat live score, play-by-play, stats and highlights for the December 10 NBA game on Bleacher Report.",
    "thin": true,
@@ -39,7 +81,7 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqNC10ZFBQOWY5Y0JwTkJybEYzVGF3OUdPSFlCSU9IM1g5T1hRWE1malFGQ3Y3TlVmd0JweHh3UFllWDhiYTE5M3NDUktpX3dSX1NEVVliclRkcHVHMlZVT3A5cDFXSmVTVTFmOUVqZGd6blJ0M0E?oc=5",
    "t": 1796864193000,
    "n": 1,
-   "id": 3,
+   "id": 6,
    "link": "https://whitehotmagazine.com/articles/at-art-basel-miami-beach/8233",
    "text": "A Miami gallery’s twentieth-anniversary presentation and the pleasure of discovering art before knowing its history.\n\nElliot & Erick Jiménez, Marlon Portales and Nina Surel with gallerist Anthony Spinello at Art Basel Miami Beach 2026. Courtesy of Spinello Projects.\nDeep blue curtains framed the entrance to Spinello Projects at Art Basel Miami Beach. Inside, paintings, photographs and ceramic sculptures occupied a darker, more intimate space than the brightly lit aisles of the fair.\nI rarely walk into a gallery booth and find myself enchanted by almost everything on display. Usually, one or two pieces catch my attention. This time, I moved from one work to the next with the same curiosity.\nI spoke briefly with the artists and made a few portraits. Ordinarily, I would have asked them questions about their work, but on this occasion, I was more interested in looking than asking.\nI discovered afterward that Spinello Projects was concluding its twentieth-anniversary season with its debut in Art Basel Miami Beach’s Galleries sector.\nThere was also an unexpected connection to Whitehot’s own history. In December 2012, Shana Beth Mason wrote about Agustina Woodgate , represented by Spinello Projects, identifying her as the first Miami-based artist to present a solo project in the fair’s Positions sector.\nFourteen years later, the gallery presented I Could See the Water at the Edge of All Things , bringing together Elliot & Erick Jiménez, Marlon Portales and Nina Surel.\nWithout realizing it, I had been drawn to an exhibition composed entirely of artists who call Miami home.\nElliot & Erick Jiménez with The Magician II (2026). Archival pigment print on canvas, found brass hands, candles and crystals, 60 × 40 inches. Photograph by Peter Koloff.\nAs a photographer, I was especially interested in the work of Elliot & Erick Jiménez.\nBorn in Miami to Cuban immigrant parents and raised by their Afro-Cuban grandmother, the identical twins draw upon mythology, Catholic iconography and the Lucumí spiritual traditions of Cuba.\nI photographed the brothers standing on either side of The Magician II (2026), an arched composition in which two blue hands emerge from darkness above a table draped in blue fabric.\nCandles, crystals and a pair of found brass hands mounted on the frame give the work the appearance of a private altar.\nIn Alchemical Hand (Sea and Sky) (2026), antique brass flowers, pearls and gilded ex-votos become part of the photographic surface.\nWhat fascinates me about their photography is how they use real objects to create a world that seems imaginary.\nTheir work is held in the collection of the Pérez Art Museum Miami. They also photographed Bad Bunny for TIME ’s first all-Spanish cover in 2023.\nMarlon Portales with Nocturno para Ana (2026). Oil on canvas, 90 × 80 inches. Photograph by Peter Koloff.\nI fully appreciated the scale of Marlon Portales’s painting when I photographed him in front of Nocturno para Ana (2026).\nPortales, who was born in Pinar del Río, Cuba, in 1991, depicts a reclining figure beneath a tree, surrounded by flowers. A luminous moon sits against a blue sky interrupted by passages of pink and orange.\nThe brushwork makes it difficult to tell where the figure ends and the vegetation begins.\nDespite measuring ninety by eighty inches, the painting feels remarkably intimate. I appreciated its quietness amid everything happening at the fair.\nNina Surel with I’m Going to Transform; I’m Going to Change My Skin I & II (2026). Glazed st",
    "thin": false,
@@ -53,39 +95,11 @@
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeE1WZGdUSG5VWU5ldGVrUGRlMXhPY204NDhGajdKczZrWDhSbmNCU0o2SlRjUzVHcmdTQlNBVFlDelNyTGcxaEVYYjlFR3dnZWt4RndzU200NGUtWHdOTEJaRnBmQTRPQTNMNnlmZnFhSkdIN1Zma0dsVnR6eTI2SnhaZUJOMDFMUElrVzdtSkV4RW53aHNYY2l2Q1FZQ3M2WXlKX2N2MGpmV3VLdmc?oc=5",
    "t": 1796861713000,
    "n": 1,
-   "id": 4,
+   "id": 7,
    "link": "https://wsvn.com/news/local/miami-dade/police-search-for-72-year-old-man-reported-missing-from-miami-gardens/",
    "text": "MIAMI GARDENS, FLA. (WSVN) - The Miami Gardens Police Department is seeking the public’s help in their search for a 72-year-old man.\nDetectives said that Paul Willis was last seen on Northwest 37th Avenue in Miami Gardens.\nHe stands 6 feet 2 inches tall, and weighs 140 pounds. He has brown eyes and gray hair.\nDetectives said he suffers from memory loss and may be in crisis.\nAnyone with information regarding this missing person should contact the Miami Gardens Police Department at 305-474-2100",
    "thin": false,
    "desc": ""
-  },
-  {
-   "kind": "news",
-   "label": "News",
-   "title": "Alex Rodriguez brings holiday cheer to Miami-Dade with 19th annual toy drive",
-   "source": "WPLG Local 10",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaFhJRkxVZEZ4clkxLTlfMGRKUDhXeFJraHl5QW51U3o5ZVRrak9aOFRfQTJWQk10ZWFuQUpaLTM4d3QwamlmV3pPUElMUnpwaE9rVEhQNmU2cm5LbGVnUUlweGNxSGozcExGNDBlTmM5QjA3NTlEeDlvZFU2aVlQVXlfX0tiU0ZtWDJ2WmpodC1ielZjVXYydm5PMWFJWmpjSjJWNzdzVzU5MnpBeUF4REhlWlc4WExqYXRyclhQVG8?oc=5",
-   "t": 1796859555000,
-   "n": 1,
-   "id": 5,
-   "link": "https://www.local10.com/news/local/2026/12/09/alex-rodriguez-brings-holiday-cheer-to-miami-dade-with-19th-annual-toy-drive/",
-   "text": "MIAMI-DADE COUNTY, Fla. — From big-league baseball to big-time holiday cheer, Alex Rodriguez returned to his old home turf to deliver gifts and smiles. The baseball legend hosted his 19th annual toy drive at the Boys & Girls Clubs of Miami-Dade, returning to the same field where he first learned to play the game. Rodriguez said the organization and its sponsors helped him growing up. “When I came up we didn’t have much resources, so it was the Boys and Girls Club and sponsors that helped us,” Rodriguez said. From Little League dreams to Major League stardom, Rodriguez’s return brought the holiday tradition full circle. Santa also made a grand entrance, arriving by helicopter instead of his usual sleigh. The event brought together big gifts, bigger dreams and a holiday tradition focused on giving back.",
-   "thin": false,
-   "desc": "From big-league baseball to big-time holiday cheer, Alex Rodriguez returned to his old home turf to deliver gifts and smiles."
-  },
-  {
-   "kind": "news",
-   "label": "News",
-   "title": "‘CULTURED’ and Raffles Residences Coconut Grove Just Made a Compelling Case for Leaving Miami Beach Behind",
-   "source": "Cultured Mag",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRlBJMzRueV83R3VMYkFTenhxUDFlcENMc0sxT25tNEl0MW9QZmdrcDZHWDZOSWo3ZlJ0YmhZS0dja2FNNTFMeTg1amx1dVJrRnBIWF9OUVhqUDV2di0wemJpS3RpLWxtWUlxVDVJbjdYQXFRa3JzeVVKeTBpWl9SU2c1RGRxVjR4aFRDSXZiN21HUG8?oc=5",
-   "t": 1796859045000,
-   "n": 1,
-   "id": 6,
-   "link": "https://culturedmag.com/article/2026/12/09/architecture-raffles-residences-coconut-grove/",
-   "text": "The hospitality brand lured Miami Art Week’s cognoscenti away to Coconut Grove for a conversation about the art of living well.\n\nPedro Pascal’s ‘Behemoth!’ Cello Teacher on How the Actor Became a Virtuoso in Three Months\nHow Our Editors Build the Annual ‘CULTURED’ Young Artists List\nMarina Abramović and Esther Perel on How to Reclaim Desire in a Digital Age",
-   "thin": false,
-   "desc": "The hospitality brand lured Miami Art Week’s cognoscenti away to Coconut Grove for a conversation about the art of living well."
   },
   {
    "kind": "news",
@@ -95,22 +109,8 @@
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1TQkowOU5BMGd1UUQyeGIza29oTFBLNERLQnFtazlxcVExMVNMN0c4YWZmRFdrSU00enloUzRxM1d1VXMxYnk3TEd1cWlZS3ZrRDBKcWFJOU5oRXA0RS1EaGx3?oc=5",
    "t": 1796857712000,
    "n": 1,
-   "id": 7,
-   "thin": true
-  },
-  {
-   "kind": "news",
-   "label": "News",
-   "title": "Food truck employee hospitalized after smoker explosion in SW Miami-Dade",
-   "source": "WSVN",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51ck9UbVEySTRIbU1SbEZOTW4yZmlZWTdhb3dYdmNpLTliUVJZNkRlOVZZX2h1WUhUTGJnS2hTb3h4Vm1YTFJucWZDSXlBQlpqeTFTaTlzVkI5SEtscjF4eUp5ZVg0aGpBX201TzNUa0FLQU0zTVhWbmgwMA?oc=5",
-   "t": 1796856411000,
-   "n": 1,
    "id": 8,
-   "link": "https://wsvn.com/news/local/miami-dade/miami-ribs-bbq-smoker-explosion/",
-   "text": "A food truck employee was hospitalized after a smoker exploded at the Miami Ribs Barbecue Restaurant in Miami.\n\nSOUTHWEST MIAMI-DADE, FLA. (WSVN) - A bad burn left a man hospitalized.\nMiami-Dade Sheriff’s Office deputies said the food truck employee was rushed to the hospital after a smoker exploded.\nThe explosion took place at Miami Ribs Barbecue Restaurant on Southwest 144th Street and 177th Avenue.\nParamedics with the Miami-Dade Fire Rescue took the victim to a nearby hospital. His condition is unclear.",
-   "thin": false,
-   "desc": ""
+   "thin": true
   },
   {
    "kind": "news",
@@ -129,8 +129,8 @@
   {
    "kind": "history",
    "label": "History",
-   "title": "1836: Dade County is created",
-   "desc": "Dade County was created on February 4, 1836, named after Major Francis L. Dade and the Miami River. That same year, Fort Dallas was built and served as a military base during the Second Seminole War.",
+   "title": "1891: Julia Tuttle buys 640 acres on the Miami River",
+   "desc": "In 1891, Julia Tuttle moved to South Florida and bought 640 acres on the north bank of the Miami River.",
    "id": 10
   }
  ]
