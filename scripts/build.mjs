@@ -21,7 +21,8 @@ const ST = {
   MX: +(process.env.HEAD_MAX || 300), // tallest a line of text may get
   W3: +(process.env.HEAD_WORDS3 || 10), // headlines longer than this many words use 4 lines instead of 3
   BOT: +(process.env.HEAD_BOTTOM || 18), // space under the headline
-  FADE: process.env.HEAD_FADE ? +process.env.HEAD_FADE : 110, // how far above the headline the black fade starts, in pixels. 0 = the old long fade that also covered the logo
+  FADE: process.env.HEAD_FADE ? +process.env.HEAD_FADE : 130, // how far above the headline the black fade starts, in pixels. 0 = the old long fade that also covered the logo
+  END: +(process.env.HEAD_FADE_END || 100), // how far below the top of the headline the fade keeps going before it is solid black, in pixels
   LOGO: +(process.env.LOGO_HEIGHT || 132), // height of the logo above the headline, in pixels (the post is 1440 tall)
 };
 const CIRCLE_DEPTH = +(process.env.CIRCLE_DEPTH_CHANCE || .5); // chance a post with a circle gets the depth effect (main subject in front of the circle)
@@ -358,9 +359,8 @@ async function compose(headlines, photoBuf, circleBuf, style) {
     const c2 = createCanvas(W, H), x = c2.getContext('2d'); x.drawImage(c, 0, 0);
     const hl = headlineCanvas(headline), hy = H - hl.height - ST.BOT; // text bottom edge sits 40px from the bottom, same as the 40px side margins
     const fy = Math.max(0, hy - (ST.FADE || ((lg ? lh + 6 : 0) + 130))); // the fade covers the headline block plus a long, soft ramp above it (logo included), so it grows and shrinks with the headline and is on every post
-    const pH = (hy - fy) / (H - fy); // where the headline starts inside the fade
-    const g2 = x.createLinearGradient(0, fy, 0, H); // gradual S-curve from photo to black, then solid black from the top of the headline down, like the posts you make by hand
-    for (let i = 0; i <= 14; i++) { const t = i / 14; g2.addColorStop(pH * t, 'rgba(0,0,0,' + (.97 * t * t * t * (t * (6 * t - 15) + 10)).toFixed(4) + ')'); } g2.addColorStop(1, 'rgba(0,0,0,1)'); // smootherstep ease: starts and ends flat so there is no visible edge where the fade begins
+    const g2 = x.createLinearGradient(0, fy, 0, Math.min(H, hy + ST.END)); // soft S-curve from photo to black, ending a little below the top of the headline, like the posts you make by hand
+    for (let i = 0; i <= 14; i++) { const t = i / 14; g2.addColorStop(t, 'rgba(0,0,0,' + (t * t * t * (t * (6 * t - 15) + 10)).toFixed(4) + ')'); } // long soft ease from photo to black: flat at the start (no edge), and it keeps going a little under the first headline line
     x.fillStyle = g2; x.fillRect(0, fy, W, H - fy);
     x.drawImage(hl, 0, hy);
     if (lg) x.drawImage(lg, (W - lw) / 2, hy - lh - 6, lw, lh); // logo sits centered just above the headline, like your regular posts
@@ -385,7 +385,7 @@ function page(posts, cands, meta) {
  <button type="button" class="ctog" role="switch" aria-checked="true" aria-label="Circle photo" data-cid="${c.id}">Circle<i></i></button>
 </div>`;
   }).join('\n');
-  const data = JSON.stringify({ repo: REPO, base: IMG_BASE, date: meta.date, pick: meta.pick, layout: { bot: ST.BOT, fade: ST.FADE, logo: ST.LOGO }, posts }).replace(/</g, '\\u003c');
+  const data = JSON.stringify({ repo: REPO, base: IMG_BASE, date: meta.date, pick: meta.pick, layout: { bot: ST.BOT, fade: ST.FADE, end: ST.END, logo: ST.LOGO }, posts }).replace(/</g, '\\u003c');
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Today's Posts</title><link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/favicon-32.png"><meta name="theme-color" content="#EA742E">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>

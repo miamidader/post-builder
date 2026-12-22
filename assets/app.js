@@ -10,7 +10,7 @@
   const say = (i, t) => { const e = document.querySelector('[data-s="' + i + '"]'); if (e) e.textContent = t; };
 
   /* ---------- your own photo: the post is put together right here on the phone, so no paid image AI is needed ---------- */
-  const LAY = D.layout || { bot: 18, fade: 110, logo: 132 }, GEM = 'https://gemini.google.com/app';
+  const LAY = D.layout || { bot: 18, fade: 130, end: 100, logo: 132 }, GEM = 'https://gemini.google.com/app';
   const ownBox = (pre, p) => `<details class="own"${p.plain ? ' open' : ''}><summary>Use your own photo (free Gemini app)</summary>
  <div class="row"><button type="button" class="btn ghost" data-act="${pre}gem" data-w="main">Photo prompt + Gemini</button><button type="button" class="btn ghost" data-act="${pre}gem" data-w="circle">Circle prompt + Gemini</button></div>
  <div class="row"><button type="button" class="btn dark" data-act="${pre}add" data-w="main">Add your photo</button><button type="button" class="btn ghost" data-act="${pre}add" data-w="circle">Add circle photo</button></div>
@@ -28,9 +28,9 @@
     }
     const [hl, lg] = await Promise.all([loadImg(hlUrl), loadImg('../assets/logo.png')]);
     const lw = Math.min(300, LAY.logo * lg.width / lg.height), lh = lw * lg.height / lg.width;
-    const hy = H - hl.height - LAY.bot, fy = Math.max(0, hy - (LAY.fade || lh + 6 + 130)), pH = (hy - fy) / (H - fy);
-    const g2 = x.createLinearGradient(0, fy, 0, H);
-    for (let i = 0; i <= 14; i++) { const t = i / 14; g2.addColorStop(pH * t, 'rgba(0,0,0,' + (.97 * t * t * t * (t * (6 * t - 15) + 10)).toFixed(4) + ')'); } g2.addColorStop(1, 'rgba(0,0,0,1)'); // smootherstep ease: starts and ends flat so there is no visible edge where the fade begins
+    const hy = H - hl.height - LAY.bot, fy = Math.max(0, hy - (LAY.fade || lh + 6 + 130));
+    const g2 = x.createLinearGradient(0, fy, 0, Math.min(H, hy + (LAY.end == null ? 100 : LAY.end)));
+    for (let i = 0; i <= 14; i++) { const t = i / 14; g2.addColorStop(t, 'rgba(0,0,0,' + (t * t * t * (t * (6 * t - 15) + 10)).toFixed(4) + ')'); } // long soft ease from photo to black: flat at the start (no edge), and it keeps going a little under the first headline line
     x.fillStyle = g2; x.fillRect(0, fy, W, H - fy); x.drawImage(hl, 0, hy); x.drawImage(lg, (W - lw) / 2, hy - lh - 6, lw, lh);
     return new Promise((res, rej) => c.toBlob(b => b ? res(b) : rej(new Error('could not make the image')), 'image/jpeg', .92));
   }
