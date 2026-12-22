@@ -10,7 +10,7 @@
   const say = (i, t) => { const e = document.querySelector('[data-s="' + i + '"]'); if (e) e.textContent = t; };
 
   /* ---------- your own photo: the post is put together right here on the phone, so no paid image AI is needed ---------- */
-  const LAY = D.layout || { bot: 18, fade: 170, logo: 132 }, GEM = 'https://gemini.google.com/app';
+  const LAY = D.layout || { bot: 18, fade: 110, logo: 132 }, GEM = 'https://gemini.google.com/app';
   const ownBox = (pre, p) => `<details class="own"${p.plain ? ' open' : ''}><summary>Use your own photo (free Gemini app)</summary>
  <div class="row"><button type="button" class="btn ghost" data-act="${pre}gem" data-w="main">Photo prompt + Gemini</button><button type="button" class="btn ghost" data-act="${pre}gem" data-w="circle">Circle prompt + Gemini</button></div>
  <div class="row"><button type="button" class="btn dark" data-act="${pre}add" data-w="main">Add your photo</button><button type="button" class="btn ghost" data-act="${pre}add" data-w="circle">Add circle photo</button></div>

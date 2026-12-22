@@ -21,7 +21,7 @@ const ST = {
   MX: +(process.env.HEAD_MAX || 300), // tallest a line of text may get
   W3: +(process.env.HEAD_WORDS3 || 10), // headlines longer than this many words use 4 lines instead of 3
   BOT: +(process.env.HEAD_BOTTOM || 18), // space under the headline
-  FADE: process.env.HEAD_FADE ? +process.env.HEAD_FADE : 170, // how far above the headline the black fade starts, in pixels. 0 = the old long fade that also covered the logo
+  FADE: process.env.HEAD_FADE ? +process.env.HEAD_FADE : 110, // how far above the headline the black fade starts, in pixels. 0 = the old long fade that also covered the logo
   LOGO: +(process.env.LOGO_HEIGHT || 132), // height of the logo above the headline, in pixels (the post is 1440 tall)
 };
 const CIRCLE_DEPTH = +(process.env.CIRCLE_DEPTH_CHANCE || .5); // chance a post with a circle gets the depth effect (main subject in front of the circle)
