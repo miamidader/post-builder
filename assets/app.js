@@ -30,7 +30,7 @@
     const lw = Math.min(300, LAY.logo * lg.width / lg.height), lh = lw * lg.height / lg.width;
     const hy = H - hl.height - LAY.bot, fy = Math.max(0, hy - (LAY.fade || lh + 6 + 130)), pH = (hy - fy) / (H - fy);
     const g2 = x.createLinearGradient(0, fy, 0, H);
-    g2.addColorStop(0, 'rgba(0,0,0,0)'); g2.addColorStop(pH * .25, 'rgba(0,0,0,.1)'); g2.addColorStop(pH * .5, 'rgba(0,0,0,.34)'); g2.addColorStop(pH * .75, 'rgba(0,0,0,.7)'); g2.addColorStop(pH, 'rgba(0,0,0,.97)'); g2.addColorStop(1, 'rgba(0,0,0,1)');
+    for (let i = 0; i <= 14; i++) { const t = i / 14; g2.addColorStop(pH * t, 'rgba(0,0,0,' + (.97 * t * t * t * (t * (6 * t - 15) + 10)).toFixed(4) + ')'); } g2.addColorStop(1, 'rgba(0,0,0,1)'); // smootherstep ease: starts and ends flat so there is no visible edge where the fade begins
     x.fillStyle = g2; x.fillRect(0, fy, W, H - fy); x.drawImage(hl, 0, hy); x.drawImage(lg, (W - lw) / 2, hy - lh - 6, lw, lh);
     return new Promise((res, rej) => c.toBlob(b => b ? res(b) : rej(new Error('could not make the image')), 'image/jpeg', .92));
   }

@@ -360,7 +360,7 @@ async function compose(headlines, photoBuf, circleBuf, style) {
     const fy = Math.max(0, hy - (ST.FADE || ((lg ? lh + 6 : 0) + 130))); // the fade covers the headline block plus a long, soft ramp above it (logo included), so it grows and shrinks with the headline and is on every post
     const pH = (hy - fy) / (H - fy); // where the headline starts inside the fade
     const g2 = x.createLinearGradient(0, fy, 0, H); // gradual S-curve from photo to black, then solid black from the top of the headline down, like the posts you make by hand
-    g2.addColorStop(0, 'rgba(0,0,0,0)'); g2.addColorStop(pH * .25, 'rgba(0,0,0,.1)'); g2.addColorStop(pH * .5, 'rgba(0,0,0,.34)'); g2.addColorStop(pH * .75, 'rgba(0,0,0,.7)'); g2.addColorStop(pH, 'rgba(0,0,0,.97)'); g2.addColorStop(1, 'rgba(0,0,0,1)');
+    for (let i = 0; i <= 14; i++) { const t = i / 14; g2.addColorStop(pH * t, 'rgba(0,0,0,' + (.97 * t * t * t * (t * (6 * t - 15) + 10)).toFixed(4) + ')'); } g2.addColorStop(1, 'rgba(0,0,0,1)'); // smootherstep ease: starts and ends flat so there is no visible edge where the fade begins
     x.fillStyle = g2; x.fillRect(0, fy, W, H - fy);
     x.drawImage(hl, 0, hy);
     if (lg) x.drawImage(lg, (W - lw) / 2, hy - lh - 6, lw, lh); // logo sits centered just above the headline, like your regular posts
